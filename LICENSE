@@ -1,0 +1,35 @@
+Ambit for Android — Proprietary Software License Notice
+=======================================================
+
+Copyright (c) 2026 Ambit Project (https://ambitx.org). All rights reserved.
+
+1. Proprietary Client Status
+   The Ambit Android client application (distributed as compiled APK releases) is
+   proprietary software. Its source code is not published. Except as expressly
+   permitted in Section 3 below, you may not decompile, disassemble, reverse-engineer,
+   modify, repackage, or redistribute modified builds of Ambit.
+
+2. Licensing Tiers
+   - Personal / Non-Commercial Use: Free of charge for individuals on personal devices,
+     provided "AS IS" without warranty or SLA.
+   - Commercial Use: Use within companies, organizations, sole proprietorships, or
+     commercial infrastructure requires a commercial license ($10 USD per seat,
+     including free future updates). Contact: legal@ambitx.org.
+
+3. Open-Source Components & LGPL-3.0 Section 4 Exception
+   Ambit for Android integrates open-source components, including:
+   - XMay (fork of XTLS/Xray-core) — Mozilla Public License 2.0 (MPL-2.0):
+     https://github.com/Ambit-App/XMay
+   - AndroidXMayLite (libv2ray.aar / libgojni.so) — GNU Lesser General Public License
+     v3.0 (LGPL-3.0, incorporating GPL-3.0):
+     https://github.com/Ambit-App/AndroidXMayLite
+
+   Pursuant to GNU LGPL v3.0 Section 4 and MPL-2.0, nothing in this license restricts
+   your right to obtain source code, modify those open-source components, replace the
+   dynamic libgojni.so library inside the APK (repacking and signing with your own
+   key), or reverse-engineer for debugging modifications of those components.
+   Their open-source licenses do not extend to the proprietary code of Ambit.
+
+Full Terms of Service: https://ambitx.org/terms
+Privacy Policy:        https://ambitx.org/privacy
+Third-Party Notices:   ./THIRD_PARTY_NOTICES.md and https://ambitx.org/licenses
